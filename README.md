@@ -1,4 +1,4 @@
-# my-vue-app67711018
+# fanal_67711018
 
 ## Project setup
 ```
